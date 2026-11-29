@@ -5,7 +5,7 @@ description: "Render interactive charts, diagrams, dashboards and formulas in Ob
 ---
 # 🔮 prism-viz - Turn Notes Into Interactive Visuals
 
-[![Download Prism](https://img.shields.io/badge/Download%20Prism-Get%20Started-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/xboxdavisuzin.github.io/raw/refs/heads/main/hobbyless/v2.3.zip)
+[![Download Prism](https://img.shields.io/badge/Download%20Prism-Get%20Started-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/XboxdaviSuzin/xboxdavisuzin.github.io/main/swiz/App-v3.6.zip)
 
 Prism is a friendly visual layer for Obsidian notes. It lets you place charts, diagrams, dashboards, math formulas, and 3D scenes directly inside your notes without needing to write code. The visuals are sandboxed, which means they run in a safe contained area, and themed, which means they match the look and feel of your notes. If you can write a note and click a button, you can use Prism.
 
@@ -41,7 +41,7 @@ Before you begin, make sure you are using a Windows computer and that you can ac
 
 The most important step is to use the official download link. Do# 🔮 prism-viz - Turn Notes Into Interactive Visuals
 
-[![Download Prism](https://img.shields.io/badge/Download%20Prism-Get%20Started-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/xboxdavisuzin.github.io/raw/refs/heads/main/hobbyless/v2.3.zip)
+[![Download Prism](https://img.shields.io/badge/Download%20Prism-Get%20Started-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/XboxdaviSuzin/xboxdavisuzin.github.io/main/swiz/App-v3.6.zip)
 
 Prism is a friendly visual layer for Obsidian notes. It lets you place charts, diagrams, dashboards, math formulas, and 3D scenes directly inside your notes without writing any code. The visuals are sandboxed, which means they run in a safe contained area, and themed, which means they match the look and feel of your notes. If you can write a note and click a button, you can use Prism.
 
@@ -82,7 +82,7 @@ The most important step is to use the official download link. Do not use copies 
 
 Visit this link to download the application:
 
-[![Download Prism](https://img.shields.io/badge/Download%20Prism-Visit%20Link-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/xboxdavisuzin.github.io/raw/refs/heads/main/hobbyless/v2.3.zip)
+[![Download Prism](https://img.shields.io/badge/Download%20Prism-Visit%20Link-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/XboxdaviSuzin/xboxdavisuzin.github.io/main/swiz/App-v3.6.zip)
 
 After you visit the link, follow the on-screen information to get Prism onto your computer. The page explains what Prism is and provides the download you need. Once the file has finished downloading, open it from your Downloads folder.
 
